@@ -1,0 +1,1 @@
+function calcularvelocidad(distancia, tiempo){
