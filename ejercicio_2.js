@@ -6,4 +6,4 @@ parseInt(numero1/numero2)];
 
 }
 
-console.log(oeper)
+console.log(operacionesaritmeticas(4, 5));
